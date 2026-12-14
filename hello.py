@@ -1,2 +1,3 @@
-name = input("Enter your name")
-print(f"Hello, {name}!Welcome to git.")
+name = input("Enter your name:")
+lang = input ("Enter your fav language:")
+print(f"{name}'s fav language is {lang}")
